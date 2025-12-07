@@ -1,0 +1,1 @@
+The goal of this project was to replicate the search interface of chatgpt with basic html and css, the result isn't perfect but i did my best 
